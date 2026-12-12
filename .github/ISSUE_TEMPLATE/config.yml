@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: aoqia's garden Discord
+    url: https://discord.gg/Jp3RJ4wvMG
+    about: aoqia's Discord server for discussion about anything and everything, including the leaf toolchain.
   - name: Community Discord (PZMC)
     url: https://discord.gg/TDqgR29NGe
-    about: Real-time help from other PZ modders. Also chat about the leaf toolchain.
+    about: Real-time help from other PZ modders. Previously was used to chat about the leaf toolchain, but the topic was moved to aoqia's garden Discord.
